@@ -21,7 +21,7 @@ export const PORTFOLIO_DATA = {
   projects: [
     {
       id:1,
-      title: "cyber security",
+      title: "cyber security trdtr",
       description: "A collaborative task management application with real-time updates and team collaboration features.",
       tech: ["jss","html"],
       link: "https://guardian-ai-58d32dd0.base44.app"
